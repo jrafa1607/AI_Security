@@ -1,0 +1,27 @@
+Copyright (c) 2026 João Rafael Gonçalves Evangelista
+
+AI Security: Hands-on Notebooks on AI and LLM Security, Privacy, and Robustness
+https://github.com/jrafa1607/AI_Security
+
+This work (source code, notebooks, documentation and images) is licensed under
+the Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0).
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format.
+  - Adapt: remix, transform, and build upon the material.
+
+Under the following terms:
+  - Attribution: you must give appropriate credit, provide a link to the
+    license, and indicate if changes were made (see CITATION.cff).
+  - NonCommercial: you may not use the material for commercial purposes
+    without prior written permission from the author.
+
+No warranties are given. The material is provided "as is", for education and
+defense only; do not use the techniques against systems you do not own or are
+not authorized to test.
+
+Full legal code:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+SPDX-License-Identifier: CC-BY-NC-4.0

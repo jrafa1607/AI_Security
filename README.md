@@ -58,8 +58,8 @@ GitHub shows a **Cite this repository** button generated from [`CITATION.cff`](C
 
 ---
 
-#### ⚖️ Intellectual Property (IP) Notice
+#### ⚖️ License
 
-All source code, documentation, and research methodologies contained in this repository are the exclusive Intellectual Property of the author. All rights reserved. Use of this content for academic or professional purposes must include proper citation and attribution to the original research (see [How to Cite](#-how-to-cite)).
+This work is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt it for non-commercial purposes, such as study, teaching and research, as long as you give appropriate credit (see [How to Cite](#-how-to-cite)). Commercial use requires prior written permission from the author. See [`LICENSE`](LICENSE).
 
-**Copyright © 2026 [João Rafael](https://www.linkedin.com/in/jrafa1607/).**
+**Copyright © 2026 [João Rafael Gonçalves Evangelista](https://www.linkedin.com/in/jrafa1607/).**
