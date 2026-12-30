@@ -29,6 +29,6 @@ jobs:
       - name: Execute notebooks
         run: |
           pytest --nbmake --nbmake-timeout=300 \
-            Adversarial_Attacks.ipynb Data_Poisoning.ipynb Guardrails.ipynb \
-            Model_Extraction_And_Inversion.ipynb Privacy_And_Data_Minimization.ipynb \
-            Prompt_Injection.ipynb RAG_Access_Control.ipynb
+            Notebooks/Adversarial_Attacks.ipynb Notebooks/Data_Poisoning.ipynb Notebooks/Guardrails.ipynb \
+            Notebooks/Model_Extraction_And_Inversion.ipynb Notebooks/Privacy_And_Data_Minimization.ipynb \
+            Notebooks/Prompt_Injection.ipynb Notebooks/RAG_Access_Control.ipynb
