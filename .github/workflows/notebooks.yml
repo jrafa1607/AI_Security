@@ -25,10 +25,9 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install "numpy>=1.26,<3" nbmake pytest
+      # Runs every notebook in Notebooks/, so new ones are picked up automatically.
       # AI_Hallucination.ipynb is skipped: it downloads a model and its output is random by design
       - name: Execute notebooks
         run: |
-          pytest --nbmake --nbmake-timeout=300 \
-            Notebooks/Adversarial_Attacks.ipynb Notebooks/Algorithmic_Accountability.ipynb Notebooks/Data_Poisoning.ipynb Notebooks/Guardrails.ipynb \
-            Notebooks/Model_Extraction_And_Inversion.ipynb Notebooks/Privacy_And_Data_Minimization.ipynb \
-            Notebooks/Prompt_Injection.ipynb Notebooks/RAG_Access_Control.ipynb
+          pytest --nbmake --nbmake-timeout=300 Notebooks/ \
+            --ignore=Notebooks/AI_Hallucination.ipynb
