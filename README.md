@@ -19,11 +19,12 @@ Hands-on Python notebooks on **AI and LLM security**. Each one shows how an AI s
 | [Data Poisoning](https://colab.research.google.com/github/jrafa1607/AI_Security/blob/main/Notebooks/Data_Poisoning.ipynb) | Labels and backdoors | LLM04 | T0020 |
 | [Adversarial Attacks](https://colab.research.google.com/github/jrafa1607/AI_Security/blob/main/Notebooks/Adversarial_Attacks.ipynb) | FGSM evasion | — | T0015 |
 | [Model Extraction](https://colab.research.google.com/github/jrafa1607/AI_Security/blob/main/Notebooks/Model_Extraction_And_Inversion.ipynb) | Theft and membership | LLM02, 10 | T0024 |
+| [Algorithmic Accountability](https://colab.research.google.com/github/jrafa1607/AI_Security/blob/main/Notebooks/Algorithmic_Accountability.ipynb) | Audit trail, fairness, review | — | — |
 | [AI Hallucination](https://colab.research.google.com/github/jrafa1607/AI_Security/blob/main/Notebooks/AI_Hallucination.ipynb) | Grounding, consistency | LLM09 | — |
 
 OWASP codes refer to the [OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/); ATLAS IDs refer to [MITRE ATLAS](https://atlas.mitre.org/) techniques (prefix `AML.`). Each link opens the notebook in **Google Colab**; run it with `Runtime > Run all`.
 
-To run locally, use `pip install -r requirements.txt`. Seven notebooks need only NumPy and are executed on every push by the CI. *AI Hallucination* downloads a small model ([Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)) and is run manually, since sampled answers vary by design.
+To run locally, use `pip install -r requirements.txt`. Eight notebooks need only NumPy and are executed on every push by the CI. *AI Hallucination* downloads a small model ([Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)) and is run manually, since sampled answers vary by design.
 
 ---
 
@@ -54,7 +55,7 @@ The attack simulations run only against toy models built inside each notebook an
 
 GitHub shows a **Cite this repository** button generated from [`CITATION.cff`](CITATION.cff). APA format:
 
-> Evangelista, J. R. G. (2026). *AI Security: Hands-on Notebooks on AI and LLM Security, Privacy, and Robustness* (Version 1.1.0) [Computer software]. https://github.com/jrafa1607/AI_Security
+> Evangelista, J. R. G. (2026). *AI Security: Hands-on Notebooks on AI and LLM Security, Privacy, and Robustness* (Version 1.2.0) [Computer software]. https://github.com/jrafa1607/AI_Security
 
 ---
 
